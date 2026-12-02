@@ -1,8 +1,8 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout/Layout.jsx";
 import { views } from "./data/views.js";
+import Home from "./pages/Home/Home.jsx";
 
-// Vista temporal: se irá reemplazando por la vista real en cada commit.
 function Placeholder({ name }) {
   return (
     <section className="view container">
@@ -11,18 +11,22 @@ function Placeholder({ name }) {
   );
 }
 
+// Relaciona el id de cada vista (data/views.js) con su componente.
+const pages = {
+  home: <Home />,
+  projects: <Placeholder name="projects" />,
+  experience: <Placeholder name="experience" />,
+  contact: <Placeholder name="contact" />,
+};
+
 export default function App() {
   return (
     <Layout>
       <Routes>
         {views.map((view) => (
-          <Route
-            key={view.id}
-            path={view.path}
-            element={<Placeholder name={view.id} />}
-          />
+          <Route key={view.id} path={view.path} element={pages[view.id]} />
         ))}
-        {/* Cualquier ruta desconocida vuelve al inicio */}
+
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Layout>

@@ -1,5 +1,6 @@
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { profile } from "../../data/profile.js";
+import Button from "../../components/Button/Button.jsx";
 
 // Vista 01 · Inicio
 export default function Home() {
@@ -10,6 +11,7 @@ export default function Home() {
       <div className="home__content">
         <p className="eyebrow">
           <span className="dot" />
+          {t.hero.available}
         </p>
 
         <h1 className="home__tittle">
@@ -19,6 +21,15 @@ export default function Home() {
         </h1>
 
         <p className="home__role">{t.hero.role}</p>
+
+        <div className="home__actions">
+          <Button to="/proyectos" size="lg">
+            {t.hero.viewProjects}
+          </Button>
+          <Button href={profile.cvPath} download variant="outline" size="lg">
+            {t.hero.downloadCv}
+          </Button>
+        </div>
       </div>
     </section>
   );

@@ -1,7 +1,7 @@
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { profile } from "../../data/profile.js";
 import Button from "../../components/Button/Button.jsx";
-
+import "./Home.css";
 // Vista 01 · Inicio
 export default function Home() {
   const { t } = useLanguage();

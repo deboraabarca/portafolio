@@ -3,3 +3,22 @@
   padding-block: clamp(24px, 5vw, 60px);
 }
 
+.home__title {
+  margin-top: 26px;
+  font-size: var(--fs-hero);
+  font-weight: var(--fw-bold);
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+
+.home__title span {
+  display: block;
+}
+
+.home__role {
+  margin-top: 26px;
+  font-size: var(--fs-role);
+  font-weight: var(--fw-light);
+  letter-spacing: 0.14em;
+}

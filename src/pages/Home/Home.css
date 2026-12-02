@@ -22,3 +22,10 @@
   font-weight: var(--fw-light);
   letter-spacing: 0.14em;
 }
+
+.home__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 48px;
+}

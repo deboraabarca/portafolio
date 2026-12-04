@@ -3,6 +3,7 @@ import { useLanguage } from "../../context/LanguageContext.jsx";
 import { projects } from "../../data/projects.js";
 import ProjectPreview from "./ProjectPreview.jsx";
 import ProjectRow from "./ProjectRow.jsx";
+import "./Projects.css";
 
 // Vista 02 · Proyectos
 export default function Projects() {

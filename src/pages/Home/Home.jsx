@@ -1,8 +1,11 @@
+import { lazy, Suspense } from "react";
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { profile } from "../../data/profile.js";
 import Button from "../../components/Button/Button.jsx";
 import "./Home.css";
 // Vista 01 · Inicio
+
+const Scene = lazy(() => import("../../components/Scene3D/Scene.jsx"));
 export default function Home() {
   const { t } = useLanguage();
 
@@ -30,6 +33,11 @@ export default function Home() {
             {t.hero.downloadCv}
           </Button>
         </div>
+      </div>
+      <div className="home__scene">
+        <Suspense fallback={null}>
+          <Scene />
+        </Suspense>
       </div>
     </section>
   );

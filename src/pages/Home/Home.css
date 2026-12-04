@@ -67,4 +67,7 @@
   .home {
     grid-template-columns: 1fr;
   }
+  .home__scene {
+    height: 340px;
+  }
 }

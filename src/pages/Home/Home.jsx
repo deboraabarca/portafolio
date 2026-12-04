@@ -17,7 +17,7 @@ export default function Home() {
           {t.hero.available}
         </p>
 
-        <h1 className="home__tittle">
+        <h1 className="home__title">
           {profile.nameLines.map((line) => (
             <span key={line}>{line}</span>
           ))}

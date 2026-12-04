@@ -38,6 +38,7 @@ export default function Home() {
         <Suspense fallback={null}>
           <Scene />
         </Suspense>
+        <span className="home__hint">{t.hero.dragHint}</span>
       </div>
     </section>
   );

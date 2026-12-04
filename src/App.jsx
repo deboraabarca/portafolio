@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout/Layout.jsx";
 import { views } from "./data/views.js";
 import Home from "./pages/Home/Home.jsx";
+import Projects from "./pages/Projects/Projects.jsx";
 
 function Placeholder({ name }) {
   return (
@@ -14,7 +15,7 @@ function Placeholder({ name }) {
 // Relaciona el id de cada vista (data/views.js) con su componente.
 const pages = {
   home: <Home />,
-  projects: <Placeholder name="projects" />,
+  projects: <Projects />,
   experience: <Placeholder name="experience" />,
   contact: <Placeholder name="contact" />,
 };

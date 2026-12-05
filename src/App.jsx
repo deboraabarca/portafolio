@@ -3,6 +3,7 @@ import Layout from "./components/Layout/Layout.jsx";
 import { views } from "./data/views.js";
 import Home from "./pages/Home/Home.jsx";
 import Projects from "./pages/Projects/Projects.jsx";
+import Experience from "./pages/Experience/Experience.jsx";
 
 function Placeholder({ name }) {
   return (
@@ -16,7 +17,7 @@ function Placeholder({ name }) {
 const pages = {
   home: <Home />,
   projects: <Projects />,
-  experience: <Placeholder name="experience" />,
+  experience: <Experience />,
   contact: <Placeholder name="contact" />,
 };
 

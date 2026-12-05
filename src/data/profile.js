@@ -1,6 +1,7 @@
 export const profile = {
   name: "Debora Abarca Zavala",
   nameLines: ["Debora", "Abarca Zavala"],
+  location: { es: "Lima, Perú", en: "Lima, Peru" },
   email: "abarcazavalad@gmail.com",
   cvPath: "/cv-debora-abarca.pdf",
   socials: [

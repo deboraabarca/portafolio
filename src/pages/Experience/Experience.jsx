@@ -1,5 +1,6 @@
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { skills, timeline } from "../../data/experience.js";
+import "./Experience.css";
 
 // Vista 03 · Experiencia
 export default function Experience() {

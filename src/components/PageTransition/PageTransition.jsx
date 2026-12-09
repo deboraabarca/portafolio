@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-
+import "./PageTransition.css";
 export default function PageTransition({ children }) {
   const reduceMotion = useReducedMotion();
   const offset = reduceMotion ? 0 : 16;

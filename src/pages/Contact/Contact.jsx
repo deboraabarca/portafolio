@@ -1,6 +1,7 @@
 import { ArrowUpRightIcon } from "../../components/Icons/Icons.jsx";
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { profile } from "../../data/profile.js";
+import "./Contact.css";
 
 // Vista 04 · Contacto
 export default function Contact() {

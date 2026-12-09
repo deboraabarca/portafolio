@@ -4,6 +4,7 @@ import { views } from "./data/views.js";
 import Home from "./pages/Home/Home.jsx";
 import Projects from "./pages/Projects/Projects.jsx";
 import Experience from "./pages/Experience/Experience.jsx";
+import Contact from "./pages/Contact/Contact.jsx";
 
 function Placeholder({ name }) {
   return (
@@ -18,7 +19,7 @@ const pages = {
   home: <Home />,
   projects: <Projects />,
   experience: <Experience />,
-  contact: <Placeholder name="contact" />,
+  contact: <Contact />,
 };
 
 export default function App() {

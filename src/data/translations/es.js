@@ -23,7 +23,7 @@ export default {
     about:
       "Diseñadora y desarrolladora web en Lima. Me interesa que lo creativo y lo sostenible vayan juntos: sitios con personalidad, eficientes y construidos para durar.",
     skills: "Habilidades",
-    timeLine: "Trayectoria",
+    timeline: "Trayectoria",
   },
   contact: {
     eyebrow: "Contacto",

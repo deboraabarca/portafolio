@@ -5,6 +5,7 @@ import LanguageToggle from "../LanguageToggle/LanguageToggle.jsx";
 import Logo from "../Logo/Logo.jsx";
 import NavPill from "../NavPill/NavPill.jsx";
 import ThemeToggle from "../ThemeToggle/ThemeToggle.jsx";
+import MobileMenu from "../MobileMenu/MobileMenu.jsx";
 import "./Header.css";
 
 export default function Header() {
@@ -26,6 +27,7 @@ export default function Header() {
         <Button to="/contacto" variant={isContact ? "inverse" : "primary"}>
           {t.nav.contact}
         </Button>
+        <MobileMenu />
       </div>
     </header>
   );

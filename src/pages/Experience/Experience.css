@@ -48,7 +48,7 @@ margin-top: 0;
 /* ---------- Trayectoria ---------- */
 .timeline__item{
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 150px 1fr;
   gap: var(--space-4);
   padding-block: 22px;
   border-top: 1px solid var(--line);

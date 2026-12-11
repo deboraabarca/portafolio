@@ -41,6 +41,9 @@ export default function Experience() {
                 <div>
                   <p className="timeline__role">{localize(item.role)}</p>
                   <p className="timeline__place">{localize(item.place)}</p>
+                  <p className="timeline__description">
+                    {localize(item.description)}
+                  </p>
                 </div>
               </li>
             ))}

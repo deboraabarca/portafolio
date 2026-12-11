@@ -46,7 +46,13 @@ margin-top: 0;
 }
 
 /* ---------- Trayectoria ---------- */
-.timeline__item{
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.timeline__item {
   display: grid;
   grid-template-columns: 150px 1fr;
   gap: var(--space-4);
@@ -54,24 +60,32 @@ margin-top: 0;
   border-top: 1px solid var(--line);
 }
 
-.timeline__item:last-child{
+.timeline__item:last-child {
   border-bottom: 1px solid var(--line);
 }
 
-.timeline__period{
+.timeline__period {
   font-size: var(--fs-sm);
   color: var(--text-muted);
 }
 
-.time__role{
+.timeline__role {
   font-size: 1.5rem;
   font-weight: var(--fw-medium);
   letter-spacing: -0.01em;
 }
 
-.timeline__place{
+.timeline__place {
   margin-top: 4px;
   font-size: var(--fs-base);
+  color: var(--text-muted);
+}
+
+.timeline__description {
+  margin-top: 10px;
+  max-width: 60ch;
+  font-size: var(--fs-base);
+  line-height: 1.55;
   color: var(--text-muted);
 }
 

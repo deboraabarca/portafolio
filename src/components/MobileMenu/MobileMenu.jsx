@@ -3,6 +3,7 @@ import { NavLink, useLocation } from "react-router-dom";
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { views } from "../../data/views.js";
 import { CloseIcon, MenuIcon } from "../Icons/Icons.jsx";
+import "./MobileMenu.css";
 
 const pad = (n) => String(n).padStart(2, "0");
 

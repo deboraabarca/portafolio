@@ -83,7 +83,7 @@ margin-top: 0;
 
 .timeline__description {
   margin-top: 10px;
-  max-width: 60ch;
+  max-width: 44ch;
   font-size: var(--fs-base);
   line-height: 1.55;
   color: var(--text-muted);

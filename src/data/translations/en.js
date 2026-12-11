@@ -16,7 +16,7 @@ export default {
   projects: {
     eyebrow: "Select work",
     title: "Projects",
-    viewProjects: "View project",
+    viewProject: "View project",
   },
   experience: {
     eyebrow: "About me",
